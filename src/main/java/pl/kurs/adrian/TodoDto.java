@@ -1,0 +1,7 @@
+package pl.kurs.adrian;
+
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+
+@JsonIgnoreProperties(ignoreUnknown = true)
+public record TodoDto(Long id, String title, boolean completed) {
+}
